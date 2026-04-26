@@ -1,0 +1,19 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Dependencies and build artifacts
+node_modules/
+bin/
+obj/
+dist/
+*.log
+
+# Sensitive environment variables
+.env
+.env.local
+
+# IDE-specific settings
+.vscode/
+.idea/
+*.swp
